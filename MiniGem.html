@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تحميل لعبة MiniGem</title>
+    <style>
+        body { 
+            font-family: Tahoma, sans-serif; 
+            background-color: #0f172a; 
+            color: #fff; 
+            text-align: center; 
+            padding: 50px; 
+        }
+        .container { 
+            background: #1e293b; 
+            padding: 40px; 
+            border-radius: 15px; 
+            max-width: 500px; 
+            margin: auto; 
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5); 
+        }
+        h1 { color: #38bdf8; }
+        p { color: #94a3b8; line-height: 1.6; }
+        .download-btn { 
+            display: inline-block; 
+            margin-top: 20px; 
+            padding: 15px 30px; 
+            background: #22c55e; 
+            color: white; 
+            text-decoration: none; 
+            font-size: 18px; 
+            font-weight: bold; 
+            border-radius: 8px; 
+            transition: 0.3s; 
+            box-shadow: 0 4px 10px rgba(34, 197, 94, 0.4);
+        }
+        .download-btn:hover { 
+            background: #16a34a; 
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>لعبة MiniGem</h1>
+        <p>هذا البرنامج عبارة عن سكريبت بايثون تفاعلي من برمجة <b>أيمن</b>. انقر على الزر أدناه لتحميل ملف اللعبة وتشغيله مباشرة على جهازك!</p>
+        
+        <!-- زر التحميل -->
+        <a id="downloadLink" class="download-btn">تحميل MiniGem (Python)</a>
+    </div>
+
+    <script>
+        // الكود البرمجي الخاص بك
+        const pythonCode = `print("tybe exit to exit")
+#words
+#english
+while True:
+    words_talk = input("you: ")
+    if words_talk == "hi":
+        print("hello how are you too")
+    if words_talk == "exit":
+        print("goodbye my brother")
+        exit()
+    if words_talk == "im good":
+        print("ok good my brother what you need to talk about today?")
+    if words_talk == "im bad":
+        print("why what happened my brother what you need to make to make you happy")
+    #spams
+    if words_talk == "fuck":
+        print("sorry i will close you are not respectful")
+        exit()
+    if words_talk == "bitch":
+        print("sorry i will close you are not respectful")
+        exit()
+    if words_talk == "bitch ass":
+        exit()
+    #questions
+    if words_talk == "how many people in earth":
+        print("the around the earth from 6B to 7B")
+    if words_talk == "how many people around the earth":
+        print("the around the earth from 6B to 7B")`;
+
+        // تجهيز الملف للتحميل التلقائي بالاسم الجديد MiniGem.py
+        const blob = new Blob([pythonCode], { type: 'text/plain' });
+        const link = document.getElementById('downloadLink');
+        link.href = URL.createObjectURL(blob);
+        link.download = 'MiniGem.py';
+    </script>
+
+</body>
+</html>
